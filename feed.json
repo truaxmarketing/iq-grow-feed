@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -333,6 +333,46 @@
         "studio"
       ],
       "url": "https://businessofhome.com/workshop/beyond-seo-building-trust-and-securing-clients-in-an-ai-driven-search-landscape",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "The New Search Reality: Get Discovered by Using AI",
+      "provider": "Business of Home LAUNCH, Jennifer Smiga",
+      "type": "course",
+      "date": null,
+      "label": "Recording",
+      "paths": [
+        "studio"
+      ],
+      "url": "https://businessofhome.com/workshop/the-new-search-reality-get-discovered-by-using-ai",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "Optimizing AI: Boost Discovery, Leads and Profitability in 2026",
+      "provider": "Business of Home LAUNCH, Jim Thornton",
+      "type": "course",
+      "date": null,
+      "label": "Recording",
+      "paths": [
+        "studio"
+      ],
+      "url": "https://businessofhome.com/workshop/optimizing-ai-boost-discovery-leads-and-profitability-in-2026",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "Conquering Content: Harnessing AI to Produce 5 Content Pieces with 1 Prompt",
+      "provider": "Business of Home LAUNCH, Ericka Saurit",
+      "type": "course",
+      "date": null,
+      "label": "Recording",
+      "paths": [
+        "studio",
+        "early"
+      ],
+      "url": "https://businessofhome.com/workshop/conquering-content-harnessing-ai-to-produce-5-content-pieces-with-1-prompt",
       "status": "published",
       "availability": "On demand"
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -158,6 +158,52 @@
         "studio"
       ],
       "url": "https://kbis.com/sessions/get-your-remodeling-website-cited-by-googles-ai-available-live-on-demand/",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "How Designers Win in the 2026 Search Era: AI, Google, and Buyer Behavior",
+      "provider": "NKBA webinar, Kate Stallings",
+      "type": "ceu",
+      "date": null,
+      "label": "0.1 CEU · Webinar recording",
+      "paths": [
+        "ceu",
+        "kb",
+        "studio"
+      ],
+      "url": "https://nkba.org/learning/webinars/how-designers-win-in-the-2026-search-era-ai-google-and-buyer-behavior/",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "AI Note-Taking for Client Meetings: Enhance Service and Boost Client Satisfaction",
+      "provider": "NKBA webinar, Brandy Lawson",
+      "type": "ceu",
+      "date": null,
+      "label": "0.1 CEU · Webinar recording",
+      "paths": [
+        "ceu",
+        "kb",
+        "studio",
+        "early"
+      ],
+      "url": "https://nkba.org/learning/webinars/ai-note-taking-for-client-meetings-enhance-service-and-boost-client-satisfaction/",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "Always-On Marketing: AI + Automation to Stay Visible and Booked",
+      "provider": "NKBA webinar, Debra Scarpa",
+      "type": "ceu",
+      "date": null,
+      "label": "0.1 CEU · Webinar recording",
+      "paths": [
+        "ceu",
+        "kb",
+        "studio"
+      ],
+      "url": "https://nkba.org/learning/webinars/always-on-marketing-ai-automation-to-stay-visible-and-booked/",
       "status": "published",
       "availability": "On demand"
     },

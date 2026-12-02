@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -13,6 +13,20 @@
         "ceu"
       ],
       "url": "https://mn.asid.org/events/ceu-when-clients-bring-ai-leading-the-design-conversation",
+      "status": "published"
+    },
+    {
+      "title": "The Invisible Buyer: How Consumers Will Find and Choose You in 2027",
+      "provider": "NKBA webinar, Kate Stallings",
+      "type": "ceu",
+      "date": "2027-01-13",
+      "label": "0.1 CEU · Live webinar",
+      "paths": [
+        "ceu",
+        "kb",
+        "studio"
+      ],
+      "url": "https://nkba.org/learning/webinars/the-invisible-buyer-how-consumers-will-find-and-choose-you-in-2027/",
       "status": "published"
     },
     {

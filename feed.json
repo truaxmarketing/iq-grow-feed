@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -27,18 +27,6 @@
         "studio"
       ],
       "url": "https://nkba.org/learning/webinars/the-invisible-buyer-how-consumers-will-find-and-choose-you-in-2027/",
-      "status": "published"
-    },
-    {
-      "title": "RETAIL READY: Practical AI Training for Independent Retailers",
-      "provider": "Dallas Market Center · Alison Dodson, Trudi Bartow, Cole Daugherty",
-      "type": "event",
-      "date": "2026-12-02",
-      "label": "Free · Webinar",
-      "paths": [
-        "showroom"
-      ],
-      "url": "https://www.dallasmarketcenter.com/press-room/dallas-market-center-to-host-free-retail-ready-webinar-on-using-ai-to-run-a-smarter-store/",
       "status": "published"
     },
     {
@@ -218,6 +206,51 @@
         "studio"
       ],
       "url": "https://nkba.org/learning/webinars/always-on-marketing-ai-automation-to-stay-visible-and-booked/",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "How AI Analytics Can Help Improve your Business",
+      "provider": "NKBA webinar, Thaddeus Whittenburg",
+      "type": "ceu",
+      "date": null,
+      "label": "0.1 CEU · Webinar recording",
+      "paths": [
+        "ceu",
+        "kb",
+        "showroom"
+      ],
+      "url": "https://nkba.org/learning/webinars/how-ai-analytics-can-help-improve-your-business/",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "5 Game-Changing AI Strategies Remodelers Use to Boost Profits",
+      "provider": "NKBA webinar, Jeff Wilson",
+      "type": "ceu",
+      "date": null,
+      "label": "0.1 CEU · Webinar recording",
+      "paths": [
+        "ceu",
+        "kb",
+        "studio"
+      ],
+      "url": "https://nkba.org/learning/webinars/5-game-changing-ai-strategies-remodelers-use-to-boost-profits/",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "Maximize Return with AI-Powered Targeted Ads for Kitchen and Bath",
+      "provider": "NKBA webinar, Dennis Oz",
+      "type": "ceu",
+      "date": null,
+      "label": "0.1 CEU · Webinar recording",
+      "paths": [
+        "ceu",
+        "kb",
+        "studio"
+      ],
+      "url": "https://nkba.org/learning/webinars/maximize-return-w-ai-powered-targeted-ads-for-kitchen-and-bath/",
       "status": "published",
       "availability": "On demand"
     },

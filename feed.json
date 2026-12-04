@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -41,6 +41,19 @@
         "showroom"
       ],
       "url": "https://kbis.com/sessions/ai-in-action-smarter-designs-stronger-business/",
+      "status": "published"
+    },
+    {
+      "title": "AI Across the Remodeling Business: Workflows That Save 10+ Hours Per Week",
+      "provider": "KBIS 2027, Voices from the Industry · Las Vegas",
+      "type": "event",
+      "date": "2027-02-02",
+      "label": "In person · Workshop",
+      "paths": [
+        "kb",
+        "studio"
+      ],
+      "url": "https://kbis.com/sessions/ai-across-the-remodeling-business-workflows-that-save-10-hours-per-week/",
       "status": "published"
     },
     {

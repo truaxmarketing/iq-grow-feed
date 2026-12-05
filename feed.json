@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -95,6 +95,19 @@
       "url": "https://designlearning.asid.org/product?catalog=MO_CEU_T_PC_FR_AI_ETHICS24",
       "status": "published",
       "availability": "On demand"
+    },
+    {
+      "title": "Marketing & Media 101 Learning Series (includes AI Marketing 101)",
+      "provider": "ASID, Design Learning by ASID",
+      "type": "course",
+      "date": null,
+      "label": "Digital badge · Starts Jan 2027",
+      "paths": [
+        "studio",
+        "early"
+      ],
+      "url": "https://designlearning.asid.org/product?catalog=ADPMKTG_MEDIA101_WTR27",
+      "status": "published"
     },
     {
       "title": "Designer Discussion Den: Technology in Your Business",

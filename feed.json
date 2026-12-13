@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -67,6 +67,19 @@
         "studio"
       ],
       "url": "https://kbis.com/sessions/launch-your-first-ai-agent-built-live-no-code-60-minutes/",
+      "status": "published"
+    },
+    {
+      "title": "Your Brand OS: Optimizing AI to Build the Strategic System Behind Everything You Say, Share and Sell",
+      "provider": "Business of Home LAUNCH, Ericka Saurit",
+      "type": "event",
+      "date": "2027-01-13",
+      "label": "Online · Live workshop",
+      "paths": [
+        "studio",
+        "early"
+      ],
+      "url": "https://businessofhome.com/workshop/your-brand-os-optimizing-ai-to-build-the-strategic-system-behind-everything-you-say-share-and-sell",
       "status": "published"
     },
     {

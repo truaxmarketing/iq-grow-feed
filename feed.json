@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -94,6 +94,20 @@
       ],
       "url": "https://aiau.aia.org/course/details/future-ready-practice-the-ai-tech-series-sponsored-by-egnyte1",
       "status": "published"
+    },
+    {
+      "title": "An Introduction to AI in Architecture",
+      "provider": "AIA, AIAU",
+      "type": "ceu",
+      "date": null,
+      "label": "AIA LU · 4-course series",
+      "paths": [
+        "ceu",
+        "studio"
+      ],
+      "url": "https://aiau.aia.org/course/details/an-introduction-to-ai-in-architecture",
+      "status": "published",
+      "availability": "On demand"
     },
     {
       "title": "Authenticity and Ethics in the AI-Driven Branding Era",

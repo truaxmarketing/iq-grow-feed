@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -106,6 +106,34 @@
         "studio"
       ],
       "url": "https://aiau.aia.org/course/details/an-introduction-to-ai-in-architecture",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "Responsible AI Use in Architectural Practice",
+      "provider": "AIA, AIAU",
+      "type": "ceu",
+      "date": null,
+      "label": "1.5 AIA LU",
+      "paths": [
+        "ceu",
+        "studio"
+      ],
+      "url": "https://aiau.aia.org/course/details/responsible-ai-use-in-architectural-practice",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "Getting Business Value from Innovation, AI, and Digital Transformation",
+      "provider": "AIA, AIAU",
+      "type": "ceu",
+      "date": null,
+      "label": "1 AIA LU · Free",
+      "paths": [
+        "ceu",
+        "studio"
+      ],
+      "url": "https://aiau.aia.org/course/details/getting-business-value-from-innovation-ai-and-digital-transformation-1",
       "status": "published",
       "availability": "On demand"
     },

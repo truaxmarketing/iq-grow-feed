@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
       "provider": "ASID Minnesota, Veronica Sanders · Francis King, IMS Minneapolis",
       "type": "ceu",
       "date": "2027-01-13",
-      "label": "In person or Zoom · 1 CEU (IDCEC pending)",
+      "label": "In person or Zoom · 0.1 CEU (IDCEC approved)",
       "paths": [
         "studio",
         "early",
@@ -80,6 +80,16 @@
         "early"
       ],
       "url": "https://businessofhome.com/workshop/your-brand-os-optimizing-ai-to-build-the-strategic-system-behind-everything-you-say-share-and-sell",
+      "status": "published"
+    },
+    {
+      "title": "Less Admin, More Design: Putting AI to Work in Studio Designer",
+      "provider": "Business of Home LAUNCH, Robert Stone of Studio Designer",
+      "type": "event",
+      "date": "2027-01-27",
+      "label": "Online · Live workshop",
+      "paths": ["studio"],
+      "url": "https://businessofhome.com/workshop/less-admin-more-design-putting-ai-to-work-in-studio-designer",
       "status": "published"
     },
     {
@@ -203,7 +213,7 @@
       "status": "published"
     },
     {
-      "title": "Generative AI for Spatial Design",
+      "title": "AI for Interior and Spatial Design",
       "provider": "University of the Arts London",
       "type": "course",
       "date": null,

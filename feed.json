@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -67,6 +67,47 @@
         "studio"
       ],
       "url": "https://kbis.com/sessions/launch-your-first-ai-agent-built-live-no-code-60-minutes/",
+      "status": "published"
+    },
+    {
+      "title": "AI Ate the Mood Board",
+      "provider": "KBIS 2027 NEXStage, Jenna Gaidusek and Jessica Nelson · Las Vegas",
+      "type": "event",
+      "date": "2027-02-02",
+      "label": "In person · Debate and Q&A",
+      "paths": [
+        "studio",
+        "early",
+        "kb"
+      ],
+      "url": "https://kbis.com/sessions/ai-ate-the-mood-board/",
+      "status": "published"
+    },
+    {
+      "title": "Spatial AI Unlocked: Turn PDF Scans into Instant 3D & Estimates",
+      "provider": "KBIS 2027, Voices from the Industry · Las Vegas",
+      "type": "event",
+      "date": "2027-02-03",
+      "label": "In person · Workshop",
+      "paths": [
+        "kb",
+        "studio"
+      ],
+      "url": "https://kbis.com/sessions/from-blueprint-to-line-item-budget-automating-whole-house-3d-estimates-and-code-compliance/",
+      "status": "published"
+    },
+    {
+      "title": "Winning the AI Search Game: Modern Visibility for Kitchen & Bath",
+      "provider": "KBIS 2027, Voices from the Industry · Las Vegas",
+      "type": "event",
+      "date": "2027-02-04",
+      "label": "In person · Presentation",
+      "paths": [
+        "kb",
+        "studio",
+        "showroom"
+      ],
+      "url": "https://kbis.com/sessions/ai-search-visibility-and-how-buyer-search-behavior-is-changing/",
       "status": "published"
     },
     {
@@ -144,6 +185,20 @@
         "studio"
       ],
       "url": "https://aiau.aia.org/course/details/getting-business-value-from-innovation-ai-and-digital-transformation-1",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "The Architect’s Edge: Smarter Specification Workflows with AI",
+      "provider": "AIA, AIAU",
+      "type": "ceu",
+      "date": null,
+      "label": "1 AIA LU · Free",
+      "paths": [
+        "ceu",
+        "studio"
+      ],
+      "url": "https://aiau.aia.org/course/details/the-architects-edge-smarter-specification-workflows-with-ai-1",
       "status": "published",
       "availability": "On demand"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -81,6 +81,20 @@
         "kb"
       ],
       "url": "https://kbis.com/sessions/ai-ate-the-mood-board/",
+      "status": "published"
+    },
+    {
+      "title": "The Human Element Makes the Sale: Why AI Can’t Replace You",
+      "provider": "KBIS 2027, Voices from the Industry · Las Vegas",
+      "type": "event",
+      "date": "2027-02-02",
+      "label": "In person · Presentation",
+      "paths": [
+        "kb",
+        "studio",
+        "showroom"
+      ],
+      "url": "https://kbis.com/sessions/the-human-element-makes-the-sale-why-ai-cant-replace-you/",
       "status": "published"
     },
     {
@@ -199,6 +213,20 @@
         "studio"
       ],
       "url": "https://aiau.aia.org/course/details/the-architects-edge-smarter-specification-workflows-with-ai-1",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "AI Essentials for Routine Workflows",
+      "provider": "AIA, AIAU",
+      "type": "ceu",
+      "date": null,
+      "label": "1.25 AIA LU",
+      "paths": [
+        "ceu",
+        "studio"
+      ],
+      "url": "https://aiau.aia.org/course/details/ai-essentials-for-routine-workflows",
       "status": "published",
       "availability": "On demand"
     },

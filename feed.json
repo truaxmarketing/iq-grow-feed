@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -227,6 +227,34 @@
         "studio"
       ],
       "url": "https://aiau.aia.org/course/details/ai-essentials-for-routine-workflows",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "AI Foundations for Architectural Practice",
+      "provider": "AIA, AIAU",
+      "type": "ceu",
+      "date": null,
+      "label": "1.25 AIA LU",
+      "paths": [
+        "ceu",
+        "studio"
+      ],
+      "url": "https://aiau.aia.org/course/details/ai-foundations-for-architectural-practice",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "The 5 Cs of AI-ready Information",
+      "provider": "AIA, AIAU",
+      "type": "ceu",
+      "date": null,
+      "label": "1.5 AIA LU",
+      "paths": [
+        "ceu",
+        "studio"
+      ],
+      "url": "https://aiau.aia.org/course/details/the-5-cs-of-ai-ready-information",
       "status": "published",
       "availability": "On demand"
     },

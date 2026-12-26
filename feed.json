@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -27,6 +27,18 @@
         "studio"
       ],
       "url": "https://nkba.org/learning/webinars/the-invisible-buyer-how-consumers-will-find-and-choose-you-in-2027/",
+      "status": "published"
+    },
+    {
+      "title": "RETAIL READY AI Help Desk at Total Home & Gift Market",
+      "provider": "Dallas Market Center, DMC Scoop, WTC 1 Atrium · Dallas",
+      "type": "event",
+      "date": "2027-01-07",
+      "label": "In person · Jan 7 and 8",
+      "paths": [
+        "showroom"
+      ],
+      "url": "https://blog.dallasmarketcenter.com/retail-ready-ai-training",
       "status": "published"
     },
     {
@@ -255,6 +267,20 @@
         "studio"
       ],
       "url": "https://aiau.aia.org/course/details/the-5-cs-of-ai-ready-information",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "ChatGPT for Architects",
+      "provider": "AIA, AIAU, Nikita Morell",
+      "type": "ceu",
+      "date": null,
+      "label": "AIA LU · Marketing masterclass",
+      "paths": [
+        "ceu",
+        "studio"
+      ],
+      "url": "https://aiau.aia.org/course/details/chatgpt-for-architects",
       "status": "published",
       "availability": "On demand"
     },

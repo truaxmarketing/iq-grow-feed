@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -120,6 +120,19 @@
         "studio"
       ],
       "url": "https://kbis.com/sessions/from-blueprint-to-line-item-budget-automating-whole-house-3d-estimates-and-code-compliance/",
+      "status": "published"
+    },
+    {
+      "title": "Stop Deciding Alone: How to Build a Virtual Consultant Committee for Your Business",
+      "provider": "KBIS 2027, Voices from the Industry · Las Vegas",
+      "type": "event",
+      "date": "2027-02-03",
+      "label": "In person · AI workshop",
+      "paths": [
+        "kb",
+        "studio"
+      ],
+      "url": "https://kbis.com/sessions/stop-deciding-alone-how-to-build-a-virtual-board-of-directors-for-your-business/",
       "status": "published"
     },
     {

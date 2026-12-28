@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -170,6 +170,19 @@
       "label": "Online · Live workshop",
       "paths": ["studio"],
       "url": "https://businessofhome.com/workshop/less-admin-more-design-putting-ai-to-work-in-studio-designer",
+      "status": "published"
+    },
+    {
+      "title": "AI for Designers with Jessica Nelson",
+      "provider": "ASID Texas, Austin Design Community",
+      "type": "event",
+      "date": "2027-05-11",
+      "label": "Austin · Venue to be announced",
+      "paths": [
+        "studio",
+        "early"
+      ],
+      "url": "https://tx.asid.org/austin-design-community",
       "status": "published"
     },
     {

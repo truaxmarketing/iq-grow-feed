@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -307,6 +307,20 @@
         "studio"
       ],
       "url": "https://aiau.aia.org/course/details/chatgpt-for-architects",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "Beyond the Chatbot: What AI Actually Does for Healthcare Design",
+      "provider": "AIA, AIAU, with the Academy of Architecture for Health",
+      "type": "ceu",
+      "date": null,
+      "label": "1 AIA LU",
+      "paths": [
+        "ceu",
+        "studio"
+      ],
+      "url": "https://aiau.aia.org/course/details/beyond-the-chatbot-what-ai-actually-does-for-healthcare-design-1",
       "status": "published",
       "availability": "On demand"
     },

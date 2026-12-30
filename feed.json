@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -519,6 +519,20 @@
         "studio"
       ],
       "url": "https://nkba.org/learning/webinars/maximize-return-w-ai-powered-targeted-ads-for-kitchen-and-bath/",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "Local Maps Mastery: AEO Beats SEO for Remodeling Success",
+      "provider": "NKBA webinar, Rathna Ramakrishnan",
+      "type": "ceu",
+      "date": null,
+      "label": "0.1 CEU · Webinar recording",
+      "paths": [
+        "ceu",
+        "kb"
+      ],
+      "url": "https://nkba.org/learning/webinars/local-maps-mastery-aeo-beats-seo-for-remodeling-success/",
       "status": "published",
       "availability": "On demand"
     },

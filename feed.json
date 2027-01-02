@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "items": [
     {
       "title": "When Clients Bring AI: Leading the Design Conversation",
@@ -382,7 +382,7 @@
       "provider": "AI for Interiors, Jessica Nelson",
       "type": "course",
       "date": null,
-      "label": "Cohort",
+      "label": "Cohort · Starts Jan 12, 2027",
       "paths": [
         "studio"
       ],
@@ -533,6 +533,21 @@
         "kb"
       ],
       "url": "https://nkba.org/learning/webinars/local-maps-mastery-aeo-beats-seo-for-remodeling-success/",
+      "status": "published",
+      "availability": "On demand"
+    },
+    {
+      "title": "From Chaos to Control: How Automation Propels Your Business Forward",
+      "provider": "NKBA webinar, Debra Scarpa and Ashley Blaesing",
+      "type": "ceu",
+      "date": null,
+      "label": "0.1 CEU · Webinar recording",
+      "paths": [
+        "ceu",
+        "kb",
+        "studio"
+      ],
+      "url": "https://nkba.org/learning/webinars/from-chaos-to-control-how-automation-propels-your-business-forward/",
       "status": "published",
       "availability": "On demand"
     },
